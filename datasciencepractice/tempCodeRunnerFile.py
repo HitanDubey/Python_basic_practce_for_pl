@@ -1,0 +1,1 @@
+df = df.fillna(df.data.median())
