@@ -1,0 +1,126 @@
+ Part 1: The Core DSA Syllabus (Your Priority Order)
+This is the exact order you should learn and practice these topics. Do not jump ahead.
+
+Arrays & Strings: The foundation for everything. Master two-pointers, sliding window, prefix sums, and hashing patterns.
+
+Hashing (HashMap/HashSet): The "workhorse" of interview problems. Used for frequency counting, lookups, and solving problems like Two Sum.
+
+Linked Lists: Focus on reversal, cycle detection (Floyd's Algorithm), merging sorted lists, and the LRU Cache design.
+
+Stacks & Queues: Understand monotonic stacks for problems like "Next Greater Element," and how to implement a queue using stacks.
+
+Recursion & Backtracking: This is critical before tackling trees and graphs. Practice generating subsets, permutations, and solving the N-Queens problem.
+
+Binary Search: Don't just learn to search a sorted array. Learn "Binary Search on Answer" for problems like "Koko Eating Bananas".
+
+Trees (Binary Tree & BST): A very high-frequency topic. Master all traversals (inorder, preorder, postorder, level-order), Lowest Common Ancestor (LCA), and validating a BST.
+
+Heaps / Priority Queues: Essential for "Top-K" problems, finding the Kth largest/smallest element, and merging K sorted lists.
+
+Graphs (BFS, DFS): Focus on traversals, connected components, and topological sort for problems like "Course Schedule".
+
+Dynamic Programming (DP): This is the hardest topic and often the differentiator. Master the core patterns: 1D DP, 2D Grid DP, Knapsack, and Longest Common Subsequence (LCS).
+
+What to Skip (For Now): For 6–12 LPA roles, you can safely deprioritize advanced topics like Tries, Segment Trees, and complex Bit Manipulation. They are typically asked at higher-paying product companies or for specialized roles.
+
+🎯 Part 2: Pattern-Wise Question Bank (The "Real" Questions)
+Instead of a random list, here are the specific problems that are repeatedly asked across TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini, and even product companies like JPMorgan Chase.
+
+Topic 1: Arrays, Strings & Hashing (The "Big Four" of Problem Solving)
+Two Sum: The absolute classic. Asked everywhere.
+
+Best Time to Buy and Sell Stock: A fundamental array problem.
+
+Maximum Subarray (Kadane's Algorithm): Must-know for finding the maximum sum subarray.
+
+Contains Duplicate: Basic hashing problem.
+
+Valid Anagram: String manipulation and frequency counting.
+
+Missing Number: A classic problem using hashing or math.
+
+Product of Array Except Self: A great problem for practicing prefix/suffix products.
+
+Group Anagrams: Tests your ability to use hashing effectively.
+
+Longest Substring Without Repeating Characters: A must-know sliding window problem.
+
+Trapping Rain Water: A more advanced two-pointer problem, good for JPMC and similar companies.
+
+Sort an array of 0s, 1s, and 2s: A classic sorting problem.
+
+Rotate Array by K positions: A common array manipulation question.
+
+Move all zeroes to the end: Simple but tests in-place array manipulation.
+
+Topic 2: Linked Lists, Stacks & Queues
+Reverse a Linked List: The most fundamental linked list problem.
+
+Detect Cycle in a Linked List: Must-know Floyd's cycle-finding algorithm.
+
+Merge Two Sorted Linked Lists: Another very common one.
+
+Remove Nth Node from End: A good two-pointer problem.
+
+LRU Cache: A very frequent design problem that combines a doubly-linked list and a hashmap. Asked at JPMC and many others.
+
+Valid Parentheses: The go-to problem for testing stacks.
+
+Next Greater Element: A classic monotonic stack problem.
+
+Implement Queue using Stacks: Tests your understanding of stack/queue operations.
+
+Topic 3: Trees & Graphs
+Lowest Common Ancestor (LCA) of a Binary Tree: A high-frequency tree problem.
+
+Diameter of a Binary Tree: A classic recursion problem.
+
+Validate Binary Search Tree: Tests your understanding of BST properties.
+
+Binary Tree Level Order Traversal: Essential BFS traversal.
+
+Serialize and Deserialize a Binary Tree: A more advanced problem, but good for product companies.
+
+Number of Islands: The most classic graph BFS/DFS problem.
+
+Course Schedule (Topological Sort): A very common graph problem for dependency resolution.
+
+Clone Graph: Tests your ability to traverse and copy a graph structure.
+
+🧩 Part 3: The Dedicated DP Pack (As Requested)
+Dynamic Programming is often the final hurdle. Instead of solving 200+ random problems, mastering these core patterns will cover 90% of what you'll face.
+
+1D DP (Linear State Transitions)
+
+Climbing Stairs: The simplest DP problem, equivalent to Fibonacci.
+
+House Robber: Teaches the "include/exclude" decision pattern.
+
+2D Grid DP
+
+Unique Paths: The foundation for all grid-based DP problems.
+
+Minimum Path Sum: A very common cost-optimization problem on a grid.
+
+Knapsack Variants
+
+Partition Equal Subset Sum: The classic 0/1 knapsack (subset sum) problem.
+
+Coin Change: The classic unbounded knapsack problem for minimizing coins.
+
+Coin Change II: Similar to the above, but asks for the number of ways to make the change.
+
+Subsequence / Substring DP
+
+Longest Common Subsequence (LCS): The foundation for all string comparison DP.
+
+Edit Distance: A frequently asked problem that tests string transformation DP.
+
+Longest Increasing Subsequence (LIS): A must-know problem that appears in many variations.
+
+💡 Final Honest Advice for Your Strategy
+Quality Over Quantity: Solving 150–200 carefully selected problems (like the ones above) with deep understanding is far better than solving 500 problems randomly. For every problem, be able to explain the brute-force approach, the optimized approach, and its time/space complexity.
+
+Company-Specific Focus: For the service-based companies (TCS, Infosys, Wipro, etc.), ensure you are rock-solid on Arrays, Strings, Linked Lists, Hashing, and basic Trees/Graphs. For a slight edge at companies like JPMC, pay extra attention to Sliding Window, Binary Search, and LRU Cache design.
+
+Don't Neglect Core CS: Along with DSA, you will be tested on OOPs, DBMS, and Operating Systems concepts. Your oops repository is a good start, but make sure you also cover the "Most Asked Questions" like Normalization, Indexing, Process vs. Thread, and TCP vs. UDP.

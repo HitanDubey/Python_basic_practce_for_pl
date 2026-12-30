@@ -1,0 +1,227 @@
+ 100 Questions for TCS & Other MNCs (Coding + Interview)
+Section 1: Arrays (Q1–22)
+TCS loves straightforward array problems like searching, sorting, rotation, and subarray operations.
+
+Find the smallest and largest element in an array.
+
+Find the second largest and second smallest element in an array (without sorting).
+
+Reverse an array in-place.
+
+Rotate an array by K elements (left and right) – Block Swap Algorithm.
+
+Find the missing number in an array of 1 to N.
+
+Remove duplicates from a sorted array.
+
+Remove duplicates from an unsorted array.
+
+Count the frequency of each element in an array.
+
+Find all repeating elements and all non-repeating elements in an array.
+
+Find the maximum product subarray.
+
+Find the equilibrium index of an array.
+
+Find the median of an array.
+
+Sort an array according to the order defined by another array.
+
+Rearrange an array in increasing-decreasing (wave) order.
+
+Replace each element of the array by its rank in the array.
+
+Sort elements of an array by frequency.
+
+Find all symmetric pairs in an array.
+
+Move all zeros to the end (or push empty packets to the end).
+
+Find the common elements between two arrays.
+
+Find the circular rotation of an array by K positions.
+
+Find the maximum sum subarray (Kadane's Algorithm).
+
+Find the leaders in an array (elements greater than all elements to their right).
+
+Section 2: Strings (Q23–38)
+String operations like reversal, palindrome check, vowel count, and anagram detection cover the majority of TCS coding questions.
+
+Reverse a string without using built-in functions.
+
+Check if a string is a palindrome (ignore case and spaces).
+
+Check if two strings are anagrams.
+
+Count vowels and consonants in a string.
+
+Count the frequency of characters in a string.
+
+Remove duplicate characters from a string while preserving order.
+
+Find the first non-repeating character in a string.
+
+Find the largest word in a sentence.
+
+Count the number of words in a sentence.
+
+Remove all spaces from a string (without replace()).
+
+Check if a string contains only digits / only alphabets.
+
+Print all duplicate characters in a string.
+
+Find the sum of numbers present in a string.
+
+Check if string A is a rotation of string B.
+
+Replace vowels in a string with an asterisk (*) based on increasing vowel count.
+
+Find the occurrence of the last word from a given list of sentences.
+
+Section 3: Numbers & Math Logic (Q39–54)
+Digit logic, GCD, primes, and series/recursion are recurring TCS NQT patterns.
+
+Check if a number is a Prime Number (optimized to √n).
+
+Print all prime numbers in a given range.
+
+Find GCD and LCM of two numbers (Euclidean algorithm).
+
+Check if a number is an Armstrong Number.
+
+Check if a number is a Strong Number, Perfect Number, or Harshad Number.
+
+Check if a number is an Automorphic Number.
+
+Generate the Fibonacci series (iterative and recursive).
+
+Find the factorial of a number (iterative and recursive).
+
+Reverse a number and check if it is a palindrome number.
+
+Sum of digits until a single digit is obtained.
+
+Count the number of digits in a number.
+
+Find the largest digit in a number.
+
+Decimal to Binary and Binary to Decimal conversion.
+
+Check if a number is a power of 2 (bit trick).
+
+Find the roots of a quadratic equation.
+
+Calculate the sum of digits of a number.
+
+Section 4: Sorting & Searching (Q55–62)
+TCS expects you to know sorting algorithms, not just built-in functions.
+
+Implement Bubble Sort and Insertion Sort from scratch.
+
+Implement Merge Sort and Quick Sort from scratch.
+
+Implement Binary Search (iterative and recursive) on a sorted array.
+
+Find the first and last occurrence of an element in a sorted array.
+
+Implement Selection Sort and explain its time complexity.
+
+Sort an array of 0s, 1s, and 2s (Dutch National Flag problem).
+
+Find the kth smallest and kth largest element in an array.
+
+Explain the time and space complexity of all sorting algorithms you know.
+
+Section 5: Linked Lists, Stacks & Queues (Q63–72)
+These are frequently asked in Wipro, Cognizant, and TCS Digital rounds.
+
+Reverse a Linked List (iterative and recursive).
+
+Detect a cycle in a Linked List (Floyd's Algorithm).
+
+Find the middle of a Linked List.
+
+Merge two sorted Linked Lists.
+
+Remove the Nth node from the end of a Linked List.
+
+Check if a Linked List is a palindrome.
+
+Implement a Stack using an array and using a Linked List.
+
+Implement a Queue using two stacks.
+
+Implement a balanced parentheses checker using a stack.
+
+Find the next greater element for every element in an array (monotonic stack).
+
+Section 6: Trees & Graphs (Q73–80)
+Graph BFS/DFS and tree traversals are standard for Infosys SP/DSE and TCS Digital.
+
+Implement Binary Tree traversals (Inorder, Preorder, Postorder – iterative and recursive).
+
+Perform Level Order Traversal (BFS) of a Binary Tree.
+
+Find the height (or depth) of a Binary Tree.
+
+Check if a Binary Tree is a Binary Search Tree (BST).
+
+Find the Lowest Common Ancestor (LCA) of two nodes in a Binary Tree.
+
+Find the diameter of a Binary Tree.
+
+Implement BFS and DFS for a Graph.
+
+Find the number of connected components in a Graph (or "Number of Islands" problem).
+
+Section 7: Dynamic Programming (Q81–88)
+DP is a differentiator; Infosys SP and TCS Prime often ask LCS, Knapsack, and Coin Change.
+
+Implement the 0/1 Knapsack problem.
+
+Implement the Longest Common Subsequence (LCS).
+
+Implement Coin Change (minimum coins) and Coin Change II (number of ways).
+
+Solve the Climbing Stairs problem.
+
+Solve the House Robber problem.
+
+Find the Longest Increasing Subsequence (LIS).
+
+Implement the Edit Distance algorithm.
+
+Solve the Partition Equal Subset Sum problem.
+
+Section 8: Python-Specific & Output-Based Questions (Q89–94)
+TCS off-campus interviews dig deeper into Python if you list it as a skill.
+
+What is the difference between list, tuple, set, and dictionary? Give use cases for each.
+
+Explain mutable vs immutable types with examples.
+
+What is the output of code using a mutable default argument (def f(x, lst=[]))? Explain the bug.
+
+What is the difference between is and ==? Explain with integer caching (256 vs 257).
+
+Explain list comprehension, generator, and yield with examples.
+
+What is the difference between append() and extend()? What about copy() vs deepcopy()?
+
+Section 9: OOP, SQL & CS Fundamentals (Q95–100)
+Technical interviews often include OOPs, DBMS, and OS basics even if the coding round is DSA-heavy.
+
+Explain the four pillars of OOP with examples (Encapsulation, Abstraction, Inheritance, Polymorphism).
+
+What is the difference between method overloading and overriding? Does Python support overloading?
+
+Write an SQL query to find the second highest salary from an Employee table.
+
+Explain SQL Joins (Inner, Left, Right, Full) with examples.
+
+What is the difference between Process and Thread? What is a deadlock?
+
+Explain Normalization (1NF, 2NF, 3NF) and Indexing in DBMS.

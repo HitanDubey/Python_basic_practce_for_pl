@@ -1,0 +1,282 @@
+📦 Python Basics to Advanced — Full Question List
+Section A: Fundamentals & Syntax (Q1–15)
+Print output with custom separator and end character.
+
+Take multiple inputs in one line and convert to ints.
+
+Swap two variables without a third variable.
+
+Check if a number is even/odd using bitwise &.
+
+Difference between == and is for small ints, strings, lists — show with code.
+
+Explain mutable vs immutable types with examples (int, str, list, tuple, dict, set).
+
+What happens when you do a = b = [1,2,3] and modify a? Show aliasing.
+
+id() and hash() — why do two equal strings have same hash but different id?
+
+Integer caching in Python (a=256; b=256; a is b vs a=257).
+
+Type conversion: int("10"), float("3.14"), str(10), bool(""), list("abc").
+
+Operators: / vs // vs % vs ** on negative numbers.
+
+range() vs xrange() (Python 2 vs 3) and range with negative step.
+
+input() returns string — how do you safely convert to int with error handling?
+
+print(f"{x=}") debug syntax and multiple assignment unpacking a, b, *c = [1,2,3,4].
+
+None vs 0 vs False vs "" — truthiness rules.
+
+Section B: Strings (Q16–32)
+Reverse a string without slicing.
+
+Check if a string is a palindrome (ignore case and spaces).
+
+Count vowels, consonants, digits, spaces in a string.
+
+Check if two strings are anagrams.
+
+Find first non-repeating character in a string.
+
+Find all duplicate characters and their counts.
+
+Remove all spaces from a string (without replace).
+
+Remove duplicate characters while preserving order.
+
+Capitalize first letter of every word (title() vs manual).
+
+Check if a string contains only digits / only alphabets / alphanumeric.
+
+Find the longest word in a sentence.
+
+Count occurrences of a substring (overlapping vs non-overlapping).
+
+Check if string A is a rotation of string B.
+
+String slicing tricks: s[::-1], s[::2], s[-3:].
+
+split() vs partition() vs rsplit() with examples.
+
+join() — join a list of ints into a string (needs map(str, ...)).
+
+strip(), lstrip(), rstrip() — remove specific characters.
+
+Section C: Lists, Tuples, Sets, Dictionaries (Q33–55)
+Remove duplicates from a list (preserve order vs set()).
+
+Find second largest and second smallest in a list.
+
+Reverse a list in-place vs reversed().
+
+Find missing number in [1..n] and find duplicate in [1..n].
+
+Merge two sorted lists without sort().
+
+Rotate a list by K positions (left and right).
+
+Move all zeros to the end.
+
+Find all pairs that sum to a target (two-sum).
+
+Find intersection, union, and difference of two lists.
+
+Flatten a nested list (using recursion and using comprehensions).
+
+append() vs extend() vs + vs insert().
+
+List comprehension vs map() vs filter() — same task three ways.
+
+Tuple unpacking, tuple with one element (1,), why tuples are hashable.
+
+Convert list ↔ tuple ↔ set ↔ dict.
+
+Set operations: union, intersection, difference, symmetric difference, subset check.
+
+Dict basics: create, access with get(), update, delete (del, pop).
+
+Count frequency of elements using dict and Counter.
+
+Invert a dictionary (swap keys and values); handle duplicate values.
+
+Merge two dictionaries (update(), {**d1, **d2}, | in 3.9+).
+
+Sort a dict by keys, by values, and by value descending.
+
+Find key with maximum value in a dictionary.
+
+Nested dictionary access safely and flatten a nested dict.
+
+defaultdict, OrderedDict, Counter, namedtuple — one use case each.
+
+Section D: Functions, Lambda, Comprehensions (Q56–70)
+Function with default arguments; explain mutable default argument bug.
+
+*args and **kwargs — write a function accepting both.
+
+Positional-only and keyword-only arguments (/ and * in signature).
+
+lambda vs def; when lambda is a bad choice.
+
+map(), filter(), reduce() with examples.
+
+List comprehension with if, with nested loops, and dict/set comprehension.
+
+zip() and enumerate() with real examples.
+
+sorted() with key=lambda x: ... and reverse=True; multi-key sorting.
+
+Recursion: factorial, fibonacci, sum of digits, reverse a number.
+
+Recursion limit and how to check it (sys.getrecursionlimit()).
+
+Memoization with functools.lru_cache on fibonacci.
+
+Pass by value vs pass by reference (object reference) — mutate list inside function.
+
+global and nonlocal keywords with examples.
+
+Higher-order functions: function returning a function.
+
+Pure function vs side-effect function; why it matters in interviews.
+
+Section E: Logic & Coding Patterns (Q71–85)
+These replace your old triangle/armstrong files with interview-style logic.
+
+Prime check (optimized to √n) and print primes up to N (Sieve of Eratosthenes).
+
+GCD and LCM using Euclidean algorithm.
+
+Armstrong number, perfect number, strong number.
+
+Factorial iteratively and recursively.
+
+Fibonacci: iterative, recursive, and DP (list) versions.
+
+Reverse an integer and check palindrome number (handle negatives).
+
+Count digits, sum of digits, product of digits.
+
+Check if a number is a power of 2 (bit trick).
+
+Decimal to binary/octal/hex conversion manually.
+
+Pattern printing: pyramid, hollow square, Floyd's triangle, Pascal's triangle.
+
+Matrix operations: transpose, addition, multiplication (nested loops).
+
+Find the most frequent word in a sentence.
+
+Two-pointer pattern: check if a list is sorted, remove duplicates in-place.
+
+Sliding window: max sum of K consecutive elements.
+
+Binary search (iterative and recursive) on a sorted list.
+
+Section F: File Handling, Modules, JSON/CSV, Regex (Q86–98)
+Read a file line by line and count lines, words, characters.
+
+Write to a file, append to a file, read in binary mode (rb, wb).
+
+Use with open(...) and explain why it's better than manual close().
+
+Read a CSV using csv.reader and csv.DictReader.
+
+Write a list of dicts to CSV.
+
+Read/write JSON using json.load, json.dump, json.loads, json.dumps.
+
+Count word frequency from a text file and write top 10 to another file.
+
+Regex: validate email, phone number, and extract all numbers from a string.
+
+Regex: re.findall, re.search, re.sub, re.match differences.
+
+Create your own module and import it; explain if __name__ == "__main__":.
+
+Package vs module vs library; __init__.py purpose.
+
+Install a package with pip; what is requirements.txt and virtual environment (venv)?
+
+os module basics: os.path.exists, os.listdir, os.makedirs, os.getcwd.
+
+Section G: Exceptions & Context Managers (Q99–106)
+try / except / else / finally — write a division function showing all four.
+
+Catch specific exceptions vs bare except — why bare except is bad.
+
+Raise a custom exception class (e.g., InvalidAgeError).
+
+raise ... from ... chaining exceptions.
+
+assert statement and when not to use it.
+
+Difference between Exception and BaseException; KeyboardInterrupt.
+
+Write a context manager using __enter__/__exit__ and using contextlib.contextmanager.
+
+try/except inside a loop vs wrapping the loop — performance/behavior difference.
+
+Section H: Iterators & Generators (Q107–114)
+What is an iterable vs an iterator? Implement both for a custom Countdown class.
+
+iter() and next() with StopIteration handling.
+
+Generator function with yield — write a generator for even numbers up to N.
+
+Generator expression vs list comprehension — memory difference.
+
+yield from and generator chaining.
+
+Why generators are memory-efficient — show with sys.getsizeof.
+
+Read a huge file line-by-line with a generator.
+
+Infinite generator (e.g., Fibonacci stream) and take first 10 values with itertools.islice.
+
+Section I: Decorators, Closures, Scoping (Q115–122)
+Function inside a function — closure example (counter).
+
+nonlocal inside a closure.
+
+Write a simple decorator that prints function name before calling.
+
+Decorator with arguments (@repeat(3)).
+
+functools.wraps — why do decorators need it?
+
+Class-based decorator using __call__.
+
+Built-in decorators: @staticmethod, @classmethod, @property (brief, full depth is in oops).
+
+Python LEGB rule for variable scope — explain with an example.
+
+Section J: Advanced Python & Interview Traps (Q123–135)
+Shallow copy vs deep copy (copy.copy, copy.deepcopy) — list of lists bug.
+
+is vs == with None — why if x is None is preferred.
+
+Memory management: reference counting and garbage collection (brief).
+
+__slots__ — how it reduces memory for many objects.
+
+GIL (Global Interpreter Lock) — what it is and how it affects multithreading.
+
+Multithreading vs multiprocessing vs asyncio — one use case each.
+
+list vs tuple vs array.array vs numpy array — memory and speed.
+
+Time complexity of: list append, list insert(0), dict lookup, set lookup, string concatenation in loop.
+
+Why "".join(list_of_strings) is faster than += in a loop.
+
+What is __pycache__ and .pyc files?
+
+dir(), type(), isinstance(), hasattr(), getattr(), setattr().
+
+eval() vs exec() — why they are dangerous.
+
+Python 2 vs Python 3 key differences (print, division, range, unicode) — asked in service-company interviews.

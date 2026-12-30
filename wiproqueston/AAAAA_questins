@@ -1,0 +1,231 @@
+ 100 Questions for Wipro (Elite NTH / Turbo / NLTH)
+Section 1: Arrays — The #1 Wipro Topic (Q1–20)
+Wipro's coding round almost always has at least one array problem. Focus on traversal, frequency, and simple optimizations.
+
+Find the second largest element in an array (without sorting) — Wipro's most-reported coding question.
+
+Find the second largest unique element (handle duplicates) — reported in Wipro Elite NTH 2026.
+
+Find the smallest and largest element in an array.
+
+Reverse an array in-place (without extra space).
+
+Rotate an array by K positions (left and right) — both approaches expected.
+
+Remove duplicates from a sorted array.
+
+Remove duplicates from an unsorted array without using set(), preserving order — a Wipro Python favorite.
+
+Count the frequency of each element in an array.
+
+Find the missing number in an array of 1 to N.
+
+Find all repeating elements and non-repeating elements.
+
+Find the maximum sum subarray (Kadane's Algorithm).
+
+Find the maximum sum of K consecutive elements (sliding window) — reported Wipro question.
+
+Find leaders in an array (elements greater than all elements to their right).
+
+Find the equilibrium index of an array.
+
+Find the common elements between two arrays.
+
+Move all zeros to the end of an array.
+
+Find all pairs in an array that sum to a target (two-sum) — reported in Wipro AMCAT rounds.
+
+Merge two sorted arrays without using extra space.
+
+Find the difference between the counts of the most and least frequent numbers — reported Wipro question.
+
+Sort an array of 0s, 1s, and 2s (Dutch National Flag).
+
+Section 2: Strings — The #2 Wipro Topic (Q21–38)
+String manipulation is the other guaranteed area. Palindrome, frequency, and reversal are extremely high-frequency.
+
+Reverse a string without using built-in functions — top Wipro question.
+
+Check if a string is a palindrome (ignore case/spaces) — reported in Wipro interviews.
+
+Count vowels and consonants in a string.
+
+Count the frequency of characters in a string.
+
+Find the first non-repeating character — reported Wipro Elite question.
+
+Remove duplicate characters from a string (preserve order).
+
+Check if two strings are anagrams.
+
+Check if one string is a rotation of another (substring of doubled string) — reported Wipro Turbo question.
+
+Remove all spaces from a string (without replace()).
+
+Find the largest word in a sentence.
+
+Count the number of words in a sentence.
+
+Print all duplicate characters in a string.
+
+Check if a string contains only digits / only alphabets.
+
+Reverse words in a sentence (e.g., "I love India" → "India love I").
+
+Find the sum of numbers present in a string.
+
+Check if a string has balanced parentheses ((), {}, []) — reported Wipro Elite question.
+
+Count digits in a given string (e.g., "userName123" → 3) — Wipro NLTH pattern.
+
+String concatenation program (interview coding task).
+
+Section 3: Numbers & Basic Math Logic (Q39–52)
+Prime, GCD/LCM, factorial, and digit logic are standard Wipro screening questions.
+
+Check if a number is a Prime Number (optimized to √n) — Wipro expectation explicitly noted.
+
+Print all prime numbers in a given range.
+
+Find GCD and LCM of two numbers (Euclidean algorithm).
+
+Find the factorial of a number using recursion — reported Wipro interview question.
+
+Generate the Fibonacci series (iterative and recursive).
+
+Check if a number is an Armstrong Number.
+
+Reverse a number and check if it is a palindrome number.
+
+Find the sum of digits of a number.
+
+Count the number of digits in a number.
+
+Find the largest digit in a number.
+
+Decimal to Binary and Binary to Decimal conversion.
+
+Check if a number is a power of 2.
+
+Find the highest possible sum of two out of three given numbers — reported Wipro coding task.
+
+Calculate the bucket ID = sum of digits of file size (Wipro NLTH previous year).
+
+Section 4: Sorting, Searching & Hashing (Q53–60)
+Wipro tests whether you can implement basic sorting and use hashing for frequency problems.
+
+Implement Bubble Sort from scratch.
+
+Implement Insertion Sort from scratch.
+
+Implement Selection Sort and explain complexity.
+
+Implement Merge Sort from scratch.
+
+Implement Binary Search (iterative and recursive).
+
+Sort a list using built-in functions and explain the underlying algorithm.
+
+Use a hash map / dictionary to solve a frequency-counting problem.
+
+Find the kth smallest and kth largest element in an array.
+
+Section 5: Linked Lists, Stacks & Queues (Q61–68)
+Wipro expects conceptual clarity and basic implementation, not complex linked-list manipulation.
+
+Reverse a Linked List (iterative) — common in Wipro coding rounds.
+
+Detect a cycle in a Linked List (Floyd's Algorithm).
+
+Find the middle of a Linked List.
+
+Merge two sorted Linked Lists.
+
+Explain Stack and Queue with one real-world use case each.
+
+Implement a Stack using an array.
+
+Implement a Queue using two stacks.
+
+Check balanced parentheses using a stack (also listed in strings).
+
+Section 6: Recursion & Pattern Printing (Q69–74)
+Wipro loves pattern printing and simple recursion in the coding round.
+
+Print a pyramid pattern of stars.
+
+Print a hollow square pattern.
+
+Print Floyd's Triangle.
+
+Print Pascal's Triangle.
+
+Recursive factorial (already in numbers) — write it without loops.
+
+Recursive Fibonacci — write it without loops.
+
+Section 7: Python-Specific Questions (Q75–82)
+Since you use Python, Wipro interviewers will dig into Python fundamentals.
+
+Difference between list, tuple, set, and dictionary — with use cases.
+
+Explain mutable vs immutable types with examples.
+
+What is the output of a function with a mutable default argument (def f(x, lst=[]))? Explain the bug.
+
+Difference between is and == with integer caching (256 vs 257).
+
+Explain list comprehension, generator, and yield with examples.
+
+Difference between append() and extend(); copy() vs deepcopy().
+
+Why is "".join(list) faster than += in a loop?
+
+Explain *args and **kwargs with an example.
+
+Section 8: OOP — Interview Theory (Q83–90)
+OOP is a guaranteed technical interview section. Wipro asks for real examples.
+
+Explain the four pillars of OOP with examples (Encapsulation, Abstraction, Inheritance, Polymorphism).
+
+Difference between abstraction and encapsulation.
+
+What are constructors and destructors? Give examples.
+
+Difference between method overloading and method overriding.
+
+Why use OOP instead of procedural code?
+
+Implement a Singleton class in Python/Java — reported Wipro question.
+
+What is inheritance? Explain types with examples.
+
+What is polymorphism? Explain compile-time vs runtime.
+
+Section 9: DBMS & SQL — Interview Theory + Queries (Q91–96)
+Wipro asks SQL joins, normalization, and keys in almost every technical interview.
+
+Write a query to find the second highest salary.
+
+Explain SQL Joins (Inner, Left, Right, Full) with examples.
+
+Difference between GROUP BY and HAVING.
+
+Explain Normalization (1NF, 2NF, 3NF) and keys (Primary, Foreign, Candidate).
+
+Write a query to find duplicate records in a table.
+
+What are indexes, and how do they improve query performance?
+
+Section 10: OS, Networking & HR (Q97–100)
+Wipro's technical round is unusually broad — they will ask OS/CN basics even for a coding role.
+
+Difference between Process and Thread; what is a deadlock?
+
+Explain OSI/TCP-IP layers and basics of DNS — Wipro asks networking fundamentals.
+
+Explain paging and virtual memory basics.
+
+HR/Behavioral: Tell me about yourself; why Wipro; are you willing to relocate/shifts; explain your final-year project.
+

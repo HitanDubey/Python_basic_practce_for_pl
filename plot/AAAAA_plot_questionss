@@ -1,0 +1,146 @@
+ 70-Practice Questions for Your plot Repository (Python Visualization)
+Use these to build runnable scripts inside your plot/ directory. Focus on understanding why you choose a plot, not just memorizing syntax.
+
+Section 1: Matplotlib Fundamentals (1–20)
+Create a simple line plot with proper axis labels and a title.
+
+How do you create a figure with multiple subplots (e.g., a 2×2 grid)?
+
+What is the difference between plt.figure() and plt.subplots()?
+
+How do you save a figure to a PNG file with high resolution (300 DPI)?
+
+Plot two lines on the same graph with a legend and different line styles.
+
+Create a bar chart from a dictionary of categories and values.
+
+Create a horizontal bar chart and sort the bars by value.
+
+Plot a histogram of a NumPy array with a specified number of bins.
+
+Create a scatter plot of two arrays and color the points by a third variable (using a colormap).
+
+How do you add text annotations to specific points on a plot?
+
+How do you set the x-axis and y-axis limits manually?
+
+How do you rotate x-axis tick labels by 45 degrees to avoid overlap?
+
+What is the purpose of plt.tight_layout()?
+
+How do you create a plot with a logarithmic y-axis (plt.yscale('log'))?
+
+Add a horizontal reference line (axhline) and a vertical reference line (axvline) to a plot.
+
+How do you create a pie chart and format the percentage labels?
+
+What is the difference between plt.plot() and plt.step()?
+
+How do you fill the area between two lines (plt.fill_between)?
+
+Create a figure with a title and axis labels using object-oriented API (fig, ax = plt.subplots()).
+
+How do you change the global default style (e.g., plt.style.use('ggplot'))?
+
+Section 2: Seaborn for Statistical EDA (21–40)
+What is the main advantage of Seaborn over Matplotlib for EDA?
+
+Load a DataFrame and create a pairplot to visualize all numeric relationships.
+
+Create a heatmap of a correlation matrix. How do you annotate the values?
+
+Plot a boxplot of a numeric column grouped by a categorical column.
+
+Plot a violinplot and explain how to interpret it compared to a boxplot.
+
+Create a countplot of a categorical column and order the categories by frequency.
+
+Plot a scatterplot with a regression line using sns.regplot().
+
+Use sns.jointplot() to show a scatter plot with marginal histograms.
+
+What is the difference between sns.catplot() and sns.boxplot()?
+
+Plot a distplot or histplot with a KDE (Kernel Density Estimate) overlay.
+
+How do you create a barplot that shows the mean of a numeric variable per category with confidence intervals?
+
+Use sns.lmplot() to fit separate regression lines for different categories.
+
+How do you change the color palette of a Seaborn plot?
+
+Create a clustermap to hierarchically cluster rows and columns of a matrix.
+
+Plot a residplot to check the residuals of a linear regression.
+
+How do you set the figure size for a Seaborn plot?
+
+What is the difference between sns.despine() and the default plot border?
+
+Create a heatmap with a custom colormap and center the color scale at zero.
+
+Plot a kdeplot for two different groups to compare distributions.
+
+How do you add a title and axis labels to a Seaborn figure-level plot?
+
+Section 3: Plotly for Interactive Visualization (41–55)
+What is the primary advantage of Plotly over Matplotlib?
+
+Create an interactive line plot using plotly.express.
+
+Create an interactive scatter plot and add hover information.
+
+Build a box plot using Plotly Express with points overlaid.
+
+Create a histogram with Plotly Express and adjust the number of bins.
+
+How do you create a sunburst chart or a treemap for hierarchical data?
+
+Create a scatter_matrix using Plotly Express for multivariate EDA.
+
+How do you save a Plotly figure as an interactive HTML file?
+
+Create a Plotly figure with two subplots (e.g., scatter and histogram).
+
+How do you update the layout (title, axis labels, legend position) in Plotly?
+
+What is the difference between plotly.express and plotly.graph_objects?
+
+Create a choropleth map if your data has geographic information.
+
+How do you add a dropdown menu or buttons to a Plotly figure?
+
+Create an animated scatter plot using Plotly Express (animation_frame).
+
+How do you customize the color scale and marker size in a Plotly scatter plot?
+
+Section 4: Visualization Best Practices & Interview Theory (56–70)
+When would you use a scatter plot vs. a line plot?
+
+What is the difference between a figure and an axis in Matplotlib?
+
+Explain the difference between a histogram and a bar chart.
+
+Why is a box plot useful for detecting outliers?
+
+When would you choose a violin plot over a box plot?
+
+What is the purpose of a correlation heatmap in EDA?
+
+How do you choose the right number of bins for a histogram?
+
+What are common mistakes that make a plot misleading (e.g., truncated y-axis, wrong scale)?
+
+How do you visualize missing values in a dataset? (e.g., a missingness matrix or a bar chart of missing percentages).
+
+How would you visualize the distribution of a target variable in a classification problem?
+
+What plot would you use to compare the performance of multiple ML models?
+
+How do you visualize feature importance from a tree-based model?
+
+What is the role of visualization in communicating ML model results to non-technical stakeholders?
+
+How do you decide between a static plot (Matplotlib) and an interactive plot (Plotly) for a presentation?
+
+If a dataset has 50 features, how would you use visualization to identify the most important ones before modeling?

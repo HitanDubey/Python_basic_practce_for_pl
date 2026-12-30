@@ -1,0 +1,159 @@
+OOP Question Pack (Python) — 70 Questions
+Section 1: Fundamentals (Questions 1–20)
+Theory + small code snippets. These are the exact questions asked in TCS/Infosys/Wipro technical rounds.
+
+What is a class vs an object? Show with a minimal example.
+
+Difference between __init__ and __new__? When would you override __new__?
+
+What is self and why is it required in instance methods?
+
+Constructor vs destructor (__del__) in Python — when does __del__ actually run?
+
+Instance variables vs class variables — show the mutable class variable pitfall.
+
+@staticmethod vs @classmethod vs instance method — with one real use case each.
+
+Explain public, protected (_x), and private (__x) in Python. What is name mangling?
+
+What is encapsulation? Implement a class with a private attribute and @property getter/setter with validation.
+
+What is abstraction? Difference between ABC and a normal base class.
+
+What is polymorphism in Python? Compile-time vs runtime — which one does Python support?
+
+Does Python support method overloading? How do you simulate it (*args, default args, functools.singledispatch)?
+
+Difference between method overriding and method overloading with examples.
+
+How does super() work? Show with a single-inheritance example.
+
+What is __dict__? What is __slots__ and how does it save memory?
+
+What is a metaclass? Give a one-line example of when it's used.
+
+Is Python a fully object-oriented language? Justify (hint: everything is an object, but no implicit private).
+
+@dataclass vs a normal class — when to use which?
+
+Shallow copy vs deep copy of an object using the copy module.
+
+is vs == for objects. What does default == do without __eq__?
+
+What is a namespace? Explain class namespace vs instance namespace.
+
+Section 2: Inheritance, MRO & Composition (Questions 21–32)
+MRO and diamond inheritance are very high-frequency in 8–12 LPA rounds.
+
+List all types of inheritance supported in Python with a minimal example of each.
+
+What is MRO? Explain C3 linearization with a diamond-inheritance example. Print Class.__mro__.
+
+How does the diamond problem behave in Python, and how does super() resolve it?
+
+What is a Mixin class? Write one for logging or serialization.
+
+Composition vs inheritance — when do you choose composition?
+
+If two parent classes define the same method, which one wins? Demonstrate the ordering rules.
+
+Can you inherit from multiple built-in types (e.g., list, dict)? What are the risks?
+
+isinstance() vs issubclass() — differences with examples.
+
+Why can multiple inheritance be dangerous? Give one real-world safe use case (mixin/adapter).
+
+What is cooperative multiple inheritance and how does super() behave in it?
+
+What happens if you don't call super().__init__() in a subclass? Show the bug it causes.
+
+What is an abstract base class vs typing.Protocol (structural typing)? When to use each.
+
+Section 3: Magic / Dunder Methods (Questions 33–42)
+Coding-round favourites: iterators, context managers, operator overloading.
+
+Difference between __str__ and __repr__. When is each called?
+
+Implement operator overloading for a Vector class: __add__, __mul__, __eq__, __str__.
+
+Make a class iterable: implement __iter__ and __next__. Write a Range-like class.
+
+What is __call__? Write a class that behaves like a function.
+
+Implement a context manager using __enter__ and __exit__ (e.g., timing a block).
+
+Difference between __getattr__, __setattr__, and __getattribute__.
+
+Relationship between __hash__ and __eq__. Why can't a mutable object be a dict key by default?
+
+Demonstrate memory saving with __slots__ vs normal class (use sys.getsizeof or __dict__ presence).
+
+Implement __len__, __getitem__, and __contains__ for a custom Playlist class.
+
+What is __init_subclass__? Give a use case (e.g., auto-registering subclasses).
+
+Section 4: Implement From Scratch (Questions 43–60)
+These are the actual coding questions asked in 8–12 LPA MNC rounds.
+
+Implement a class with a private attribute and validated @property setter (e.g., age must be > 0).
+
+Implement an Employee hierarchy (Employee → Manager, Developer) with a polymorphic calculate_salary().
+
+Implement a BankAccount class with deposit/withdraw, custom exception InsufficientFundsError, and transaction history.
+
+Implement a Singleton class. Then implement a thread-safe Singleton using a lock.
+
+Implement a simple LRU Cache using OrderedDict or dict (very frequently asked, also links to DSA).
+
+Implement a custom iterator class that yields even numbers up to N.
+
+Implement a context manager class that opens a file and guarantees closing even on exception.
+
+Implement a TimeIt class/decorator that prints execution time of a function.
+
+Implement an abstract Shape class with area() and perimeter(); subclass Circle, Rectangle, Square.
+
+Implement a method decorator that logs method name and arguments (class + function decorator).
+
+Implement a descriptor (or property from scratch) for type-checked attributes.
+
+Implement a simple Factory function/class that returns different Shape objects based on input.
+
+Implement a Mixin that adds JSON serialization (to_json()) to any class.
+
+Implement a @dataclass Employee with order=True and field validation via __post_init__.
+
+Implement a __slots__ class for 1 million objects and compare memory with a normal class.
+
+Implement a Stack and Queue class using dunder methods (__len__, __iter__, __bool__).
+
+Demonstrate shallow vs deep copy on a class containing a nested list. Show the mutation bug.
+
+Implement a thread-safe counter class using threading.Lock.
+
+Section 5: SOLID & Design Patterns (Questions 61–65)
+Usually asked as "explain with an example" — keep one-file demos.
+
+Explain all 5 SOLID principles with a Python example for each (at least S, O, L, D with code).
+
+Implement Singleton, Factory, and Observer patterns (one file each).
+
+Implement the Strategy pattern — show why composition beats inheritance here.
+
+Give an example of a Liskov Substitution Principle violation and fix it.
+
+What is dependency injection in Python? Show constructor injection with a simple example.
+
+Section 6: Design / Scenario Questions (Questions 66–70)
+Asked at JPMC, Nagarro, GlobalLogic, Deloitte, and product-ish MNCs.
+
+Design a Parking Lot at the class level (Vehicle, ParkingSpot, ParkingLot, Ticket) — no need for full code, but class diagram + key methods.
+
+Design a Notification System (Email, SMS, Push) using polymorphism and an abstract base class.
+
+Why use ABC + @abstractmethod instead of raising NotImplementedError manually?
+
+Code review question: given a "God class" that does everything, refactor it using composition/SRP.
+
+How do you make a class immutable in Python? (frozen dataclass, namedtuple, overriding __setattr__.)
+

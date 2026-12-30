@@ -1,0 +1,156 @@
+📦 70 Coding-Round Questions for datasciencepractice
+Section 1: Pandas Data Wrangling & Cleaning (Questions 1–20)
+
+Write each as a function taking a DataFrame and returning the processed result.
+
+Load a CSV with missing values encoded as "?", "NA", and -1; standardize them to NaN and report missing % per column.
+
+Remove duplicate rows based on a subset of columns while keeping the first occurrence.
+
+Fill missing numeric values with the group-wise median (e.g., median salary per department).
+
+Fill missing categorical values with a new category "Unknown" and verify value counts.
+
+Filter rows where a string column contains a substring case-insensitively (e.g., "delhi" in city).
+
+Create a new column age_group using pd.cut() with custom bins (e.g., <18, 18–35, 35–60, >60).
+
+Group by department and compute count, mean, min, max, and std of salary in one call.
+
+Find the top 2 highest-paid employees per department using groupby + nlargest or rank.
+
+Merge two DataFrames using a left join and replace missing values in the right table with zeros.
+
+Concatenate multiple DataFrames vertically while preserving the original index as a new column.
+
+Pivot a sales table (date, product, sales) so rows are date, columns are product, values are sales.
+
+Melt a wide-format DataFrame (id, math, science, english) into long format (id, subject, score).
+
+Convert a messy date string column ("12-Jan-2023", "2023/01/15", etc.) into datetime and extract year, month, day, weekday.
+
+Compute a 7-day rolling average and a 30-day rolling sum on a time-series sales column.
+
+Identify and remove outliers from a numeric column using the IQR method (return the cleaned DataFrame).
+
+Identify and cap outliers using z-score (|z| > 3) instead of dropping them.
+
+Normalize all numeric columns using MinMaxScaler logic manually with Pandas (no sklearn).
+
+One-hot encode a categorical column manually using Pandas and drop the first dummy column to avoid multicollinearity.
+
+Count the frequency of unique values in a column and return the top 5 as a percentage Series.
+
+Given a DataFrame with duplicate IDs, aggregate duplicate rows by taking the first non-null value per column.
+
+Section 2: NumPy, Stats & Math Coding (Questions 21–32)
+These appear as short coding + output questions in MNC screening tests.
+
+Create a 5×5 NumPy array of random integers (1–100) and replace all even numbers with 0.
+
+Compute row-wise mean and column-wise standard deviation of a 2D array without loops.
+
+Implement NumPy broadcasting to subtract the column mean from every element of a matrix (standardization step).
+
+Write a function to compute Pearson correlation coefficient between two arrays from scratch.
+
+Write a function to compute Spearman rank correlation using NumPy/Pandas without scipy.
+
+Implement cosine similarity between two vectors and apply it to find the most similar row in a matrix.
+
+Compute the covariance matrix of a 2D dataset manually and compare it with np.cov.
+
+Implement Bayes’ theorem as a function for spam detection given prior, likelihood, and evidence.
+
+Generate 10,000 samples from a normal distribution and verify the 68–95–99.7 empirical rule.
+
+Implement a function to detect whether a time series has a linear trend using least-squares fit (np.polyfit).
+
+Write a function to compute information gain for a binary split using entropy from scratch.
+
+Implement min-max scaling and z-score standardization from scratch on a 2D NumPy array.
+
+Section 3: Feature Engineering & Preprocessing (Questions 33–45)
+Expect these in take-home or live coding rounds.
+
+Given a dataset with mixed numeric and categorical columns, build a preprocessing function that imputes, encodes, and scales appropriately.
+
+Detect and handle class imbalance using random undersampling and oversampling (or SMOTE concept) and show class counts before/after.
+
+Perform target encoding on a high-cardinality categorical column using the mean target per category (with smoothing).
+
+Create lag features (t-1, t-2, t-3) and rolling mean features for a time-series prediction task.
+
+Extract text features (word count, character count, average word length) from a review column using Pandas string methods.
+
+Implement a simple bag-of-words / TF-IDF vectorizer from scratch on a list of sentences.
+
+Detect multicollinearity by computing the correlation matrix and dropping one feature from every pair with correlation > 0.85.
+
+Perform PCA manually (center → covariance → eigendecomposition → project onto top-k components) on a NumPy array.
+
+Split a dataset into train/validation/test in a stratified manner (preserve class ratios) using sklearn.
+
+Write a custom sklearn transformer that adds a new feature (e.g., age * income) inside a pipeline.
+
+Given a categorical column with rare categories (<1% frequency), group them into "Other" before encoding.
+
+Remove features with zero variance and features with >40% missing values in a single reusable function.
+
+Implement binning of a continuous variable using quantiles (qcut) and one-hot encode the bins.
+
+Section 4: Scikit-learn Modeling, Pipelines & Evaluation (Questions 46–60)
+Fresher ML/Data rounds heavily test end-to-end Scikit-learn code.
+
+Build a complete Pipeline with imputation + scaling + logistic regression and fit it on a dataset.
+
+Use ColumnTransformer to apply different preprocessing to numeric and categorical columns simultaneously.
+
+Implement k-fold cross-validation manually for a logistic regression model and report mean accuracy.
+
+Compare StratifiedKFold vs KFold on an imbalanced dataset and explain the observed difference in code output.
+
+Write a custom scoring function for cross_val_score that computes F1-score manually.
+
+Train a GridSearchCV over C and kernel for an SVM and print the best parameters and score.
+
+Implement precision, recall, and F1-score from a confusion matrix without using sklearn metrics.
+
+Plot and interpret a ROC curve and compute AUC using sklearn (code-level explanation).
+
+Given predictions and probabilities, find the optimal probability threshold that maximizes F1-score.
+
+Train a RandomForestClassifier, print feature importances, and select the top 5 features for a second model.
+
+Save a trained sklearn model using joblib, reload it, and make predictions on new input.
+
+Compare K-Means clustering with elbow method (inertia) and silhouette score across k = 2 to 10.
+
+Implement a simple train-test split from scratch with shuffling and a fixed random seed.
+
+Handle data leakage in a pipeline: show the wrong way (scaling before split) vs the correct way (fit scaler only on train).
+
+Given a regression model, compute MSE, RMSE, MAE, and R² from scratch and compare with sklearn.metrics.
+
+Section 5: ML Algorithms & Mini-Projects from Scratch (Questions 61–70)
+These are the differentiator questions in 8–12 LPA MNC coding rounds.
+
+Implement Simple Linear Regression using the closed-form normal equation (no sklearn) and predict on test data.
+
+Implement Gradient Descent for Linear Regression and plot loss vs iterations.
+
+Implement Logistic Regression from scratch using sigmoid + gradient descent and report accuracy.
+
+Implement K-Nearest Neighbors from scratch for binary classification (Euclidean distance).
+
+Implement K-Means Clustering from scratch with random initialization and convergence check.
+
+Implement a Decision Tree split finder that selects the best feature and threshold using Gini impurity.
+
+Implement Naive Bayes from scratch for binary text classification using Laplace smoothing.
+
+Build a mini end-to-end project: load Titanic-like data → clean → encode → train RandomForest → evaluate F1 → print confusion matrix.
+
+Build a house-price mini-project: handle missing values, engineer 3 features, train GradientBoostingRegressor, report RMSE and feature importances.
+
+Build a customer-churn mini-project: handle imbalance, train LogisticRegression + XGBoost (or RandomForest), compare ROC-AUC, and choose the best model with justification.
